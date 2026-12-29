@@ -11,7 +11,36 @@
   <a href="mailto:seb08rs@gmail.com"><img src="https://img.shields.io/badge/Email-seb08rs%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-**Right now:** building a cloud-native platform on **Azure + Terraform**, learning **Angular + TypeScript**, and growing into **data engineering and machine learning**.
+## About me
+
+I build complete systems: I design the database, write the API, automate the data pipeline and leave it running with tests and Docker. What I enjoy most is automation, and following data from its source until it is clean and useful.
+
+### What I do
+
+| Area | How I work |
+|---|---|
+| **Backend** | REST APIs in TypeScript and Node.js, with authentication, caching, search and documentation |
+| **Data** | Relational and document models, star schemas, and pipelines with Airflow, dbt and Spark |
+| **Machine learning** | Models without data leakage, explained with SHAP and checked for fairness |
+| **Delivery** | Scrum with Jira, Docker, automated tests and CI with GitHub Actions |
+
+### Experience
+
+- **Scrum Master and developer · [Komuness CR](#real-client-komuness-cr)** · real client, 2026<br>
+  Led five developers through three sprints, all delivered on time and validated by the client. Automated the site's publications and notifications.
+- **Data and ML developer · [OwlLens](#featured-owllens)** · personal project, 2026<br>
+  Built a credit-risk platform end to end: warehouse, scoring model, orchestration and dashboard, with 66 automated tests.
+- **Backend developer · [Smart Restaurant Reservations](#1-smart-restaurant-reservations)** · team project, 2026<br>
+  Designed the initial PostgreSQL database and handled Elasticsearch, the Redis cache, Docker, and MongoDB sharding and replication.
+- **Machine learning developer · [Cardiovascular Risk and Fairness](#2-cardiovascular-risk-and-algorithmic-fairness)** · team project, 2026<br>
+  Built the Random Forest model and the agent's fairness tool, and traced most of the model's racial gap to the oversampling step.
+
+### Education and languages
+
+- **Computer Engineering**, Tecnológico de Costa Rica (TEC), since 2023
+- **Spanish** (native) and **English** (C1)
+
+**Right now:** finishing a sports analytics platform and preparing its deployment to **Azure with Terraform**.
 
 <p align="center">
   <img src="./assets/request-flow.svg" alt="A request travels from Angular through the API, the cache, the databases and the analytics layer" width="100%">
@@ -117,24 +146,26 @@ Distributed platform for restaurants, reservations and orders, with a transactio
 
 ---
 
-### 2. Sports Analytics Platform · *in development*
+### 2. Cardiovascular Risk and Algorithmic Fairness
 
-Cloud-native sports analytics platform, designed from day one to be deployed as infrastructure as code.
+*(repo: cardiovascular-risk-ai-agent)*
+
+Four models that predict cardiovascular risk from 457,670 CDC survey responses, audited to see whether they fail equally for everyone, plus a conversational agent that predicts, explains and reports fairness metrics. Academic team project, not a diagnostic tool.
 
 <p align="center">
-  <img src="./assets/diagram-sports.svg" alt="Pass map of one ingestion: the client passes to the API, PostgreSQL claims the run, StatsBomb sends the data, and the final shot into Redis invalidates the cache" width="100%">
+  <img src="./assets/diagram-cardio.svg" alt="An ECG trace whose beats are the pipeline stages. The abnormal beat is SMOTENC, where most of the Random Forest racial gap begins. Below, detection by group and the agent that answers with tool results" width="100%">
 </p>
 
-- **Working today:** idempotent ingestion from StatsBomb open data, a documented read API, JWT authentication with role-based permissions, rate limiting and CI on every push.
-- **Caching:** cache-aside with Redis. If Redis goes down, the API keeps serving from PostgreSQL.
-- **Next:** infrastructure with Terraform and deployment to Azure Container Apps.
-- The architecture is documented in `docs/architecture.md`.
+- **My part:** the Random Forest model, the agent's fairness tool with its tests, and the analysis of where the racial gap comes from.
+- **Key finding:** more than half of the Random Forest racial gap came from the oversampling technique (SMOTENC), not from the data. Removing race from the model cut that gap by 55% with no loss in AUROC.
+- **Performance:** cross-validated AUROC up to 0.825, comparing two ways of handling class imbalance across the four models.
+- **Agent:** the language model picks the tool and writes the answer, while the numbers come from the tools. Covered by 27 automated tests.
 
-**Stack:** TypeScript · Fastify · PostgreSQL · Redis · Docker · Terraform · GitHub Actions · Azure Container Apps
+**Stack:** Python · scikit-learn · XGBoost · imbalanced-learn · SHAP · Gemini API · Streamlit · pytest
 
 <p align="center">
-  <a href="https://github.com/sebro08/Sports-Pulse">
-    <img src="./assets/card-deportivo.svg" alt="Sports Analytics Platform: view repository" width="430">
+  <a href="https://github.com/sebro08/cardiovascular-risk-ai-agent">
+    <img src="./assets/card-cardio.svg" alt="Cardiovascular Risk and Algorithmic Fairness: view repository" width="430">
   </a>
 </p>
 
@@ -165,26 +196,24 @@ Full-stack application covering the whole lifecycle of a board meeting: email in
 
 ---
 
-### 4. Cardiovascular Risk and Algorithmic Fairness
+### 4. Sports Analytics Platform · *in development*
 
-*(repo: cardiovascular-risk-ai-agent)*
-
-Four models that predict cardiovascular risk from 457,670 CDC survey responses, audited to see whether they fail equally for everyone, plus a conversational agent that predicts, explains and reports fairness metrics. Academic team project, not a diagnostic tool.
+Cloud-native sports analytics platform, designed from day one to be deployed as infrastructure as code.
 
 <p align="center">
-  <img src="./assets/diagram-cardio.svg" alt="An ECG trace whose beats are the pipeline stages. The abnormal beat is SMOTENC, where most of the Random Forest racial gap begins. Below, detection by group and the agent that answers with tool results" width="100%">
+  <img src="./assets/diagram-sports.svg" alt="Pass map of one ingestion: the client passes to the API, PostgreSQL claims the run, StatsBomb sends the data, and the final shot into Redis invalidates the cache" width="100%">
 </p>
 
-- **My part:** the Random Forest model, the agent's fairness tool with its tests, and the analysis of where the racial gap comes from.
-- **Key finding:** more than half of the Random Forest racial gap came from the oversampling technique (SMOTENC), not from the data. Removing race from the model cut that gap by 55% with no loss in AUROC.
-- **Performance:** cross-validated AUROC up to 0.825, comparing two ways of handling class imbalance across the four models.
-- **Agent:** the language model picks the tool and writes the answer, while the numbers come from the tools. Covered by 27 automated tests.
+- **Working today:** idempotent ingestion from StatsBomb open data, a documented read API, JWT authentication with role-based permissions, rate limiting and CI on every push.
+- **Caching:** cache-aside with Redis. If Redis goes down, the API keeps serving from PostgreSQL.
+- **Next:** infrastructure with Terraform and deployment to Azure Container Apps.
+- The architecture is documented in `docs/architecture.md`.
 
-**Stack:** Python · scikit-learn · XGBoost · imbalanced-learn · SHAP · Gemini API · Streamlit · pytest
+**Stack:** TypeScript · Fastify · PostgreSQL · Redis · Docker · Terraform · GitHub Actions · Azure Container Apps
 
 <p align="center">
-  <a href="https://github.com/sebro08/cardiovascular-risk-ai-agent">
-    <img src="./assets/card-cardio.svg" alt="Cardiovascular Risk and Algorithmic Fairness: view repository" width="430">
+  <a href="https://github.com/sebro08/Sports-Pulse">
+    <img src="./assets/card-deportivo.svg" alt="Sports Analytics Platform: view repository" width="430">
   </a>
 </p>
 
