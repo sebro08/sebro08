@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 178" width="430" height="178" role="img" aria-label="Cardiovascular Risk and Fairness">
+  <title>Cardiovascular Risk and Fairness</title>
+  <style>
+    .t   { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #24292f; }
+    .sub { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #57606a; }
+    .acc { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #e0562f; }
+    .card{ fill: rgba(108,140,255,0.08); stroke: #6c8cff; stroke-width: 1.5; }
+    .chip{ fill: rgba(108,140,255,0.14); stroke: #6c8cff; stroke-opacity:.45; stroke-width: 1; }
+    .rule{ stroke: #6c8cff; stroke-opacity: .35; stroke-width: 1; stroke-dasharray: 3 5; }
+    .go  { animation: nudge 1.8s ease-in-out infinite; }
+    .live{ animation: blink 1.6s ease-in-out infinite; }
+    .sweep{ animation: sweep 5s ease-in-out infinite; }
+    @keyframes nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
+    @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+    @keyframes sweep { 0% { transform: translateX(-60px); opacity: 0; } 15% { opacity: .9; } 55% { opacity: .9; } 70%,100% { transform: translateX(430px); opacity: 0; } }
+    @media (prefers-color-scheme: dark) {
+      .t   { fill: #e6edf3; } .sub { fill: #8b949e; } .acc { fill: #ff8a68; }
+      .card{ fill: rgba(108,140,255,0.12); stroke: #8da6ff; }
+      .chip{ fill: rgba(141,166,255,0.16); stroke: #8da6ff; }
+    }
+    @media (prefers-reduced-motion: reduce) { .go, .live, .sweep { animation: none; } .sweep { opacity: 0; } }
+  </style>
+  <clipPath id="cl"><rect x="1" y="1" width="428" height="176" rx="14"/></clipPath>
+  <rect class="card" x="1" y="1" width="428" height="176" rx="14"/>
+  <g clip-path="url(#cl)"><rect class="sweep" x="0" y="1" width="60" height="3" fill="#ff7a59"/></g>
+  <text class="sub" x="20" y="27" font-size="10">project 04</text>
+  <rect class="chip" x="320.8" y="12" width="89.2" height="20" rx="10"/>
+  <text class="sub" x="328.8" y="26" font-size="10">team project</text>
+  <text class="t" x="20" y="54" font-size="15" font-weight="700">Cardiovascular Risk and Fairness</text>
+  <text class="sub" x="20" y="76" font-size="11">Four ML models audited by sex, race and income,</text>
+  <text class="sub" x="20" y="92" font-size="11">plus an AI agent that explains each prediction.</text>
+  <line class="rule" x1="20" y1="104" x2="410" y2="104"/>
+  <text class="sub" x="20" y="120" font-size="9" letter-spacing="1.2">KEY FINDING</text>
+  <text class="acc" x="20" y="136" font-size="11.5" font-weight="600">Oversampling drove most of RF's racial gap</text>
+  <rect class="chip" x="20.0" y="146" width="58.7" height="20" rx="10"/>
+  <text class="t" x="28.0" y="160" font-size="10">XGBoost</text>
+  <rect class="chip" x="84.7" y="146" width="89.2" height="20" rx="10"/>
+  <text class="t" x="92.7" y="160" font-size="10">scikit-learn</text>
+  <rect class="chip" x="179.9" y="146" width="40.4" height="20" rx="10"/>
+  <text class="t" x="187.9" y="160" font-size="10">SHAP</text>
+  <rect class="chip" x="226.3" y="146" width="52.6" height="20" rx="10"/>
+  <text class="t" x="234.3" y="160" font-size="10">Gemini</text>
+  <rect class="chip" x="284.9" y="146" width="70.9" height="20" rx="10"/>
+  <text class="t" x="292.9" y="160" font-size="10">Streamlit</text>
+  <text class="acc go" x="396" y="162" font-size="17" font-weight="700">→</text>
+</svg>

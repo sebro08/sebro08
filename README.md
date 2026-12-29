@@ -176,6 +176,40 @@ flowchart LR
 
 ---
 
+### 4. Cardiovascular Risk and Algorithmic Fairness
+
+*(repo: cardiovascular-risk-ai-agent)*
+
+Four models that predict cardiovascular risk from 457,670 CDC survey responses, audited to see whether they fail equally for everyone, plus a conversational agent that predicts, explains and reports fairness metrics. Academic team project, not a diagnostic tool.
+
+```mermaid
+flowchart LR
+    D["BRFSS 2024<br>457,670 responses"] --> P["Leak-free pipeline<br>5-fold CV"]
+    P --> M["4 models<br>LR, SVM, RF, XGBoost"]
+    M --> F["Fairness audit<br>sex, race, income"]
+    M --> T1["Risk prediction<br>XGBoost + SHAP"]
+    F --> T2["Fairness lookup"]
+    U["User"] --> S["Streamlit app"]
+    S --> A["Gemini agent<br>tool calling"]
+    A --> T1
+    A --> T2
+```
+
+- **My part:** the Random Forest model, the agent's fairness tool with its tests, and the analysis of where the racial gap comes from.
+- **Key finding:** more than half of the Random Forest racial gap came from the oversampling technique (SMOTENC), not from the data. Removing race from the model cut that gap by 55% with no loss in AUROC.
+- **Performance:** cross-validated AUROC up to 0.825, comparing two ways of handling class imbalance across the four models.
+- **Agent:** the language model picks the tool and writes the answer, while the numbers come from the tools. Covered by 27 automated tests.
+
+**Stack:** Python · scikit-learn · XGBoost · imbalanced-learn · SHAP · Gemini API · Streamlit · pytest
+
+<p align="center">
+  <a href="https://github.com/sebro08/cardiovascular-risk-ai-agent">
+    <img src="./assets/card-cardio.svg" alt="Cardiovascular Risk and Algorithmic Fairness: view repository" width="430">
+  </a>
+</p>
+
+---
+
 ## Also
 
 - **AP-LABS:** TEC lab management in Kotlin (Gradle), later rebuilt in TypeScript as [AP-LABS2](https://github.com/sebro08/AP-LABS2) to compare both approaches. [Repo](https://github.com/sebro08/AP-LABS)
@@ -198,7 +232,7 @@ flowchart LR
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white) ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
 
 **Data, analytics & ML**  
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white) ![Spark](https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white) ![Spark](https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-0B6E99?style=for-the-badge) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
 
 **Infrastructure & deployment**  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
