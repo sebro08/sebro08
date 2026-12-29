@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" width="880" height="520" role="img" aria-label="OwlLens: five raw tables flow through bronze, silver and gold, focus into one time-safe feature table, and fan out into risk bands A to E" xmlns:c2pa="http://c2pa.org/manifest">
+<title>OwlLens: five raw tables flow through bronze, silver and gold, focus into one time-safe feature table, and fan out into risk bands A to E</title>
+<clipPath id="f"><rect width="880" height="520" rx="14"/></clipPath><g clip-path="url(#f)">
+<rect width="880" height="520" fill="#0e1630"/>
+<text x="28" y="42" font-size="20" fill="#e8ecf8" text-anchor="start" font-family="'Avenir Next','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-weight="800">Seven million rows, one question: who will stop paying?</text>
+<text x="28" y="61" font-size="11" fill="#94a0c4" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">ribbon width = rows in each table, log scale</text>
+<text x="28" y="140" font-size="11" fill="#e8ecf8" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">transactions</text>
+<text x="184" y="140" font-size="11" fill="#94a0c4" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">7.25M</text>
+<path d="M196,117.9 C261.0,117.9 261.0,117.9 326,117.9 V154.1 C261.0,154.1 261.0,154.1 196,154.1 Z" fill="#5f7fe8" opacity="0.55"/>
+<path d="M326,117.9 C404.0,117.9 404.0,117.9 482,117.9 V154.1 C404.0,154.1 404.0,154.1 326,154.1 Z" fill="#5f7fe8" opacity="0.75"/>
+<path d="M482,117.9 C539.0,117.9 539.0,188.4 596,188.4 V203.6 C539.0,203.6 539.0,154.1 482,154.1 Z" fill="#5f7fe8" opacity="0.9"/>
+<text x="409" y="140" font-size="10.5" fill="#0b1228" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">fact_transactions</text>
+<text x="28" y="196" font-size="11" fill="#e8ecf8" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">monthly_payments</text>
+<text x="184" y="196" font-size="11" fill="#94a0c4" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">208k</text>
+<path d="M196,180.4 C261.0,180.4 261.0,180.4 326,180.4 V203.6 C261.0,203.6 261.0,203.6 196,203.6 Z" fill="#7a9bf5" opacity="0.55"/>
+<path d="M326,180.4 C404.0,180.4 404.0,180.4 482,180.4 V203.6 C404.0,203.6 404.0,203.6 326,203.6 Z" fill="#7a9bf5" opacity="0.75"/>
+<path d="M482,180.4 C539.0,180.4 539.0,208.1 596,208.1 V217.9 C539.0,217.9 539.0,203.6 482,203.6 Z" fill="#7a9bf5" opacity="0.9"/>
+<text x="409" y="196" font-size="10.5" fill="#0b1228" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">fact_monthly_payments</text>
+<text x="28" y="242" font-size="11" fill="#e8ecf8" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">loans</text>
+<text x="184" y="242" font-size="11" fill="#94a0c4" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">11.4k</text>
+<path d="M196,231.8 C261.0,231.8 261.0,231.8 326,231.8 V244.2 C261.0,244.2 261.0,244.2 196,244.2 Z" fill="#9db6fa" opacity="0.55"/>
+<path d="M326,231.8 C404.0,231.8 404.0,231.8 482,231.8 V244.2 C404.0,244.2 404.0,244.2 326,244.2 Z" fill="#9db6fa" opacity="0.75"/>
+<path d="M482,231.8 C539.0,231.8 539.0,227.4 596,227.4 V232.6 C539.0,232.6 539.0,244.2 482,244.2 Z" fill="#9db6fa" opacity="0.9"/>
+<text x="409" y="226.808" font-size="10.5" fill="#e8ecf8" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">fact_loans</text>
+<text x="28" y="288" font-size="11" fill="#e8ecf8" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">clients</text>
+<text x="184" y="288" font-size="11" fill="#94a0c4" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">10.0k</text>
+<path d="M196,278.0 C261.0,278.0 261.0,278.0 326,278.0 V290.0 C261.0,290.0 261.0,290.0 196,290.0 Z" fill="#c3b6f7" opacity="0.55"/>
+<path d="M326,278.0 C404.0,278.0 404.0,278.0 482,278.0 V290.0 C404.0,290.0 404.0,290.0 326,290.0 Z" fill="#c3b6f7" opacity="0.75"/>
+<path d="M482,278.0 C539.0,278.0 539.0,244.5 596,244.5 V249.5 C539.0,249.5 539.0,290.0 482,290.0 Z" fill="#c3b6f7" opacity="0.9"/>
+<text x="409" y="273.043" font-size="10.5" fill="#e8ecf8" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">dim_client</text>
+<text x="28" y="326" font-size="11" fill="#e8ecf8" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">client_updates</text>
+<text x="184" y="326" font-size="11" fill="#94a0c4" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">1.9k</text>
+<path d="M196,319.2 C261.0,319.2 261.0,319.2 326,319.2 V324.8 C261.0,324.8 261.0,324.8 196,324.8 Z" fill="#c3b6f7" opacity="0.55"/>
+<path d="M326,319.2 C404.0,319.2 404.0,287.0 482,287.0 V291.0 C404.0,291.0 404.0,324.8 326,324.8 Z" fill="#c3b6f7" opacity="0.75"/>
+<text x="412" y="334" font-size="10.5" fill="#f5b83d" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">SCD type 2</text>
+<rect x="191" y="106" width="10" height="234" rx="3" fill="#c8773e" stroke="none" stroke-width="0" />
+<text x="196" y="97" font-size="11" fill="#c8773e" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">BRONZE</text>
+<rect x="321" y="106" width="10" height="234" rx="3" fill="#cdd6e4" stroke="none" stroke-width="0" />
+<text x="326" y="97" font-size="11" fill="#cdd6e4" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">SILVER</text>
+<rect x="477" y="106" width="10" height="234" rx="3" fill="#f5b83d" stroke="none" stroke-width="0" />
+<text x="482" y="97" font-size="11" fill="#f5b83d" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">GOLD</text>
+<circle cx="652" cy="222" r="73" fill="#0e1630" stroke="#f5b83d" stroke-width="1.2" stroke-dasharray="2 5"/>
+<circle cx="652" cy="222" r="64" fill="#1b2650" stroke="#f5b83d" stroke-width="4" />
+<circle cx="652" cy="222" r="44" fill="#c98b1c" stroke="none" stroke-width="0" />
+<circle cx="652" cy="222" r="44" fill="none" stroke="#ffd77a" stroke-width="1" />
+<path d="M682.0,222.0 L694.0,222.0" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M681.2,228.7 L692.9,231.3" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M679.0,235.0 L689.8,240.2" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M675.5,240.7 L684.8,248.2" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M670.7,245.5 L678.2,254.8" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M665.0,249.0 L670.2,259.8" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M658.7,251.2 L661.3,262.9" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M652.0,252.0 L652.0,264.0" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M645.3,251.2 L642.7,262.9" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M639.0,249.0 L633.8,259.8" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M633.3,245.5 L625.8,254.8" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M628.5,240.7 L619.2,248.2" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M625.0,235.0 L614.2,240.2" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M622.8,228.7 L611.1,231.3" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M622.0,222.0 L610.0,222.0" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M622.8,215.3 L611.1,212.7" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M625.0,209.0 L614.2,203.8" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M628.5,203.3 L619.2,195.8" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M633.3,198.5 L625.8,189.2" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M639.0,195.0 L633.8,184.2" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M645.3,192.8 L642.7,181.1" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M652.0,192.0 L652.0,180.0" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M658.7,192.8 L661.3,181.1" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M665.0,195.0 L670.2,184.2" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M670.7,198.5 L678.2,189.2" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M675.5,203.3 L684.8,195.8" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M679.0,209.0 L689.8,203.8" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M681.2,215.3 L692.9,212.7" fill="none" stroke="#ffd77a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="652" cy="222" r="27" fill="#0b1020" stroke="none" stroke-width="0" />
+<circle cx="661" cy="212" r="6" fill="#fff" stroke="none" stroke-width="0" />
+<text x="652" y="132" font-size="12" fill="#e8ecf8" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">feature table</text>
+<text x="652" y="310" font-size="10.5" fill="#94a0c4" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">client x month,</text>
+<text x="652" y="324" font-size="10.5" fill="#94a0c4" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">past data only</text>
+<path d="M712,202.0 C759.0,202.0 759.0,126.0 806,126.0 V146.0 C759.0,146.0 759.0,210.0 712,210.0 Z" fill="#3fb58b" opacity="0.85"/>
+<circle cx="826" cy="136" r="15" fill="#3fb58b" stroke="none" stroke-width="0" />
+<text x="826" y="141" font-size="14" fill="#0e1630" text-anchor="middle" font-family="'Avenir Next','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-weight="800">A</text>
+<path d="M712,210.0 C759.0,210.0 759.0,169.0 806,169.0 V189.0 C759.0,189.0 759.0,218.0 712,218.0 Z" fill="#9ccc65" opacity="0.85"/>
+<circle cx="826" cy="179" r="15" fill="#9ccc65" stroke="none" stroke-width="0" />
+<text x="826" y="184" font-size="14" fill="#0e1630" text-anchor="middle" font-family="'Avenir Next','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-weight="800">B</text>
+<path d="M712,218.0 C759.0,218.0 759.0,212.0 806,212.0 V232.0 C759.0,232.0 759.0,226.0 712,226.0 Z" fill="#f5d547" opacity="0.85"/>
+<circle cx="826" cy="222" r="15" fill="#f5d547" stroke="none" stroke-width="0" />
+<text x="826" y="227" font-size="14" fill="#0e1630" text-anchor="middle" font-family="'Avenir Next','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-weight="800">C</text>
+<path d="M712,226.0 C759.0,226.0 759.0,255.0 806,255.0 V275.0 C759.0,275.0 759.0,234.0 712,234.0 Z" fill="#f59a3d" opacity="0.85"/>
+<circle cx="826" cy="265" r="15" fill="#f59a3d" stroke="none" stroke-width="0" />
+<text x="826" y="270" font-size="14" fill="#0e1630" text-anchor="middle" font-family="'Avenir Next','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-weight="800">D</text>
+<path d="M712,234.0 C759.0,234.0 759.0,298.0 806,298.0 V318.0 C759.0,318.0 759.0,242.0 712,242.0 Z" fill="#e5533d" opacity="0.85"/>
+<circle cx="826" cy="308" r="15" fill="#e5533d" stroke="none" stroke-width="0" />
+<text x="826" y="313" font-size="14" fill="#0e1630" text-anchor="middle" font-family="'Avenir Next','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-weight="800">E</text>
+<text x="856" y="104" font-size="10.5" fill="#94a0c4" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">risk bands, monthly</text>
+<text x="738" y="340" font-size="10.5" fill="#94a0c4" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">scorecard vs LightGBM,</text>
+<text x="738" y="354" font-size="10.5" fill="#94a0c4" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">SHAP reasons per client</text>
+<path d="M482,340 V398 H610" fill="none" stroke="#f5b83d" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<polygon points="616.0,398.0 607.0,402.5 607.0,393.5" fill="#f5b83d"/>
+<text x="468" y="388" font-size="11" fill="#e8ecf8" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">3 OLAP cubes, straight from gold</text>
+<text x="468" y="404" font-size="10.5" fill="#94a0c4" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">delinquency by product, region, month</text>
+<path d="M826,326 V398" fill="none" stroke="#f59a3d" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M826,398 H802" fill="none" stroke="#f59a3d" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<polygon points="796.0,398.0 805.0,393.5 805.0,402.5" fill="#f59a3d"/>
+<rect x="618" y="378" width="176" height="40" rx="4" fill="#1b2650" stroke="#94a0c4" stroke-width="1" />
+<rect x="630" y="401" width="5" height="9" rx="0" fill="#7a9bf5" stroke="none" stroke-width="0" />
+<rect x="637" y="395" width="5" height="15" rx="0" fill="#f5b83d" stroke="none" stroke-width="0" />
+<rect x="644" y="398" width="5" height="12" rx="0" fill="#7a9bf5" stroke="none" stroke-width="0" />
+<rect x="651" y="388" width="5" height="22" rx="0" fill="#f5b83d" stroke="none" stroke-width="0" />
+<rect x="658" y="392" width="5" height="18" rx="0" fill="#7a9bf5" stroke="none" stroke-width="0" />
+<rect x="665" y="384" width="5" height="26" rx="0" fill="#f5b83d" stroke="none" stroke-width="0" />
+<text x="684" y="403" font-size="12" fill="#e8ecf8" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">dashboard</text>
+<path d="M28,470 H852" fill="none" stroke="#33406e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="170" cy="470" r="5" fill="#e8ecf8" stroke="none" stroke-width="0" />
+<text x="170" y="492" font-size="10.5" fill="#94a0c4" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">generate</text>
+<circle cx="292" cy="470" r="5" fill="#e8ecf8" stroke="none" stroke-width="0" />
+<text x="292" y="492" font-size="10.5" fill="#94a0c4" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">dbt silver</text>
+<circle cx="414" cy="470" r="5" fill="#e8ecf8" stroke="none" stroke-width="0" />
+<text x="414" y="492" font-size="10.5" fill="#94a0c4" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">dbt gold</text>
+<circle cx="536" cy="470" r="5" fill="#f5b83d" stroke="none" stroke-width="0" />
+<text x="536" y="492" font-size="10.5" fill="#94a0c4" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">features</text>
+<circle cx="658" cy="470" r="5" fill="#e8ecf8" stroke="none" stroke-width="0" />
+<text x="658" y="492" font-size="10.5" fill="#94a0c4" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">train</text>
+<circle cx="780" cy="470" r="5" fill="#e8ecf8" stroke="none" stroke-width="0" />
+<text x="780" y="492" font-size="10.5" fill="#94a0c4" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">score</text>
+<text x="28" y="460" font-size="11" fill="#e8ecf8" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">One Airflow run</text>
+<text x="536" y="455" font-size="10.5" fill="#f5b83d" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">same build_features() here and in scoring</text>
+</g><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozYjhhODUxYS1lNWI0LTQ0MjEtYTBjZS0zNGJhN2E3N2E0NzQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaP2iR5JpSH2bIvWG7fSKW+4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1NzU3Y2M2MS0xYzdjLTQwMTAtOGNiZC04MTk2YmQyMzU4OGFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoQrcGuhPbqbvTEMVlzoQctwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggg0AVrgav+vcU82JFag/XqSDc9MZ7/iv6OaCap0PJMOekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIn64BM8oCecF3rA/3z5830AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPenFazOCBtoZZrGicI2hdmpxuLPM/UgGjStYymZaTVZZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUKzZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjNiOGE4NTFhLWU1YjQtNDQyMS1hMGNlLTM0YmE3YTc3YTQ3NC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmJlYmQxZjU0LTg0MWEtNDkxMC05N2VjLWRiZjRkOTYzNjJlY3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCDQBWuBq/69xTzYkVqD9epINz0xnv+K/o5oJqnQ8kw56JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg0AGDaI/dBBEWJVG+ugg1AOVsIgSg6JAZWkN5j92r9PKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggYkI3V7TEScIFy+b1Quh9sIv2WhSNJlxIxP2gq+ZXyHd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOWsSDjIy5FDUCm5HhiArNMb2OsgmW7GGNqyLzUTuMtNeqM/8TwURDbfFeuz2uVsW8pbvWGdHtK8Zk1Y2rCqxMU=</c2pa:manifest></metadata></svg>

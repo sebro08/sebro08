@@ -44,21 +44,9 @@
   <img src="https://raw.githubusercontent.com/sebro08/owllens/main/docs/assets/owllens-demo.gif" alt="OwlLens dashboard demo" width="90%">
 </p>
 
-```mermaid
-flowchart LR
-    G["Synthetic generator<br>10,000 clients"] --> B["Bronze<br>raw Parquet"]
-    B --> S["Silver<br>dbt + DuckDB"]
-    S --> GO["Gold<br>star schema + cubes"]
-    GO --> F["Feature store<br>time-safe"]
-    F --> M["Scorecard vs LightGBM<br>MLflow tracking"]
-    M --> SC["Batch scoring<br>bands A to E + SHAP"]
-    SC --> D["Streamlit dashboard"]
-    GO --> D
-    AF["Airflow DAG"] -.-> G
-    AF -.-> S
-    AF -.-> M
-    AF -.-> SC
-```
+<p align="center">
+  <img src="./assets/diagram-owllens.svg" alt="OwlLens: five raw tables flow through bronze, silver and gold, focus into one time-safe feature table, and fan out into risk bands A to E" width="100%">
+</p>
 
 - **Warehouse:** medallion layout in dbt + DuckDB, star schema, SCD2 client dimension, OLAP cubes and 122 tested nodes.
 - **Machine learning:** time-based and client-disjoint split to avoid leakage, interpretable scorecard compared against LightGBM, calibrated risk bands and per-client SHAP drivers.
@@ -74,6 +62,33 @@ flowchart LR
 
 ---
 
+## Real client: Komuness CR
+
+<sub>2026 · Handed over to a new team, which continues its development</sub>
+
+Community platform for events, ventures and publications in Costa Rica. I worked as **Scrum Master and developer**, leading a team of five developers to improve and extend an existing system for a real client.
+
+<p align="center">
+  <img src="./assets/diagram-komuness.svg" alt="Ripple diagram: a member creates an event or venture, the platform saves it, creates its publication automatically and notifies the whole community" width="100%">
+</p>
+
+- **Agile delivery:** three sprints managed in Jira, with the work split into tasks and each sprint closing with its own MVP. All three were delivered on time and validated by the client.
+- **Scrum Master:** when a late start cost the first sprint a week, I re-weighted its tasks and replanned around the team's real capacity. The sprint still closed on the agreed date.
+- **Automated publishing:** creating an event or venture also creates its publication, so members get more visibility with no extra work.
+- **Notifications:** each new publication notifies the site's users. I also restored the email verification that new accounts depend on.
+
+**Stack:** TypeScript · React · Tailwind · Node.js · MongoDB (Mongoose) · Jira
+
+<p align="center">
+  <a href="https://www.komunesscr.com/">
+    <img src="./assets/card-komuness.svg" alt="Komuness CR: visit the live site" width="430">
+  </a>
+</p>
+
+<p align="center"><sub>Client project, so the repository is private. The live site keeps evolving and may differ from the version I delivered.</sub></p>
+
+---
+
 ## More projects
 
 ### 1. Smart Restaurant Reservations
@@ -82,23 +97,9 @@ flowchart LR
 
 Distributed platform for restaurants, reservations and orders, with a transactional layer (OLTP) and an analytical layer (OLAP) on the same data.
 
-```mermaid
-flowchart LR
-    C["Client"] --> N["Nginx<br>load balancing"]
-    N --> A["REST API<br>Node + Express + TS"]
-    A --> K["Keycloak<br>OAuth2 and JWT"]
-    A --> R[("Redis<br>cache")]
-    A --> E[("Elasticsearch<br>search")]
-    A --> P[("PostgreSQL")]
-    A --> M[("MongoDB<br>sharded")]
-    P --> AF["Airflow"]
-    M --> AF
-    AF --> S["Spark"]
-    S --> H[("Hive on HDFS<br>Data Warehouse")]
-    H --> MB["Metabase<br>dashboards"]
-    P --> G[("Neo4j<br>routes and graphs")]
-    M --> G
-```
+<p align="center">
+  <img src="./assets/diagram-reservations.svg" alt="Transit map of the restaurant platform: the booking line, the search line, the 02:00 night train to the warehouse and the graph line share the same stations" width="100%">
+</p>
 
 - **Swappable database engine:** `DB_TYPE=postgres` or `mongodb` and the system switches engines with no code changes, thanks to a repository abstraction built around a `RepositoryFactory`.
 - **High availability:** MongoDB with sharding (config servers, routers, replica sets) and automatic initialization.
@@ -120,19 +121,13 @@ flowchart LR
 
 Cloud-native sports analytics platform, designed from day one to be deployed as infrastructure as code.
 
-```mermaid
-flowchart LR
-    U["Client"] --> API["REST API<br>TypeScript + Fastify"]
-    API --> PG[("PostgreSQL")]
-    API --> RD[("Redis")]
-    GH["GitHub Actions"] -.-> TF["Terraform"]
-    TF -.-> AZ["Azure Container Apps"]
-```
+<p align="center">
+  <img src="./assets/diagram-sports.svg" alt="Pass map of one ingestion: the client passes to the API, PostgreSQL claims the run, StatsBomb sends the data, and the final shot into Redis invalidates the cache" width="100%">
+</p>
 
-Dotted lines show what comes next (CI/CD and deployment on Azure).
-
-- **Done (phases 1 to 3):** project structure, Fastify API, PostgreSQL and Redis with Docker Compose, versioned SQL migrations, health checks and tests.
-- **Next:** infrastructure with Terraform, a GitHub Actions pipeline and deployment to Azure Container Apps.
+- **Working today:** idempotent ingestion from StatsBomb open data, a documented read API, JWT authentication with role-based permissions, rate limiting and CI on every push.
+- **Caching:** cache-aside with Redis. If Redis goes down, the API keeps serving from PostgreSQL.
+- **Next:** infrastructure with Terraform and deployment to Azure Container Apps.
 - The architecture is documented in `docs/architecture.md`.
 
 **Stack:** TypeScript · Fastify · PostgreSQL · Redis · Docker · Terraform · GitHub Actions · Azure Container Apps
@@ -151,15 +146,9 @@ Dotted lines show what comes next (CI/CD and deployment on Azure).
 
 Full-stack application covering the whole lifecycle of a board meeting: email invitations, agenda, attendance, live decisions and tasks, and the final minutes as a PDF. Team project.
 
-```mermaid
-flowchart LR
-    U["User"] --> F["Angular 19<br>guard + JWT interceptor"]
-    F -->|"REST"| B["Express 5 + TypeScript"]
-    B --> O["TypeORM"]
-    O --> D[("MySQL 8")]
-    B --> M["Nodemailer"]
-    B --> P["PDFKit<br>minutes"]
-```
+<p align="center">
+  <img src="./assets/diagram-meetings.svg" alt="Board meeting seen from above: three visitors ask questions, a factory deals three kinds of agenda items onto the session table, and an adapter seats a board member as a system user" width="100%">
+</p>
 
 - **Three agenda item types** (informative, strategic and approval) created with a Factory pattern and stored in a single table using table inheritance.
 - **Queries built with the Visitor pattern:** meetings a member missed, and minutes by presenter or by task owner.
@@ -182,18 +171,9 @@ flowchart LR
 
 Four models that predict cardiovascular risk from 457,670 CDC survey responses, audited to see whether they fail equally for everyone, plus a conversational agent that predicts, explains and reports fairness metrics. Academic team project, not a diagnostic tool.
 
-```mermaid
-flowchart LR
-    D["BRFSS 2024<br>457,670 responses"] --> P["Leak-free pipeline<br>5-fold CV"]
-    P --> M["4 models<br>LR, SVM, RF, XGBoost"]
-    M --> F["Fairness audit<br>sex, race, income"]
-    M --> T1["Risk prediction<br>XGBoost + SHAP"]
-    F --> T2["Fairness lookup"]
-    U["User"] --> S["Streamlit app"]
-    S --> A["Gemini agent<br>tool calling"]
-    A --> T1
-    A --> T2
-```
+<p align="center">
+  <img src="./assets/diagram-cardio.svg" alt="An ECG trace whose beats are the pipeline stages. The abnormal beat is SMOTENC, where most of the Random Forest racial gap begins. Below, detection by group and the agent that answers with tool results" width="100%">
+</p>
 
 - **My part:** the Random Forest model, the agent's fairness tool with its tests, and the analysis of where the racial gap comes from.
 - **Key finding:** more than half of the Random Forest racial gap came from the oversampling technique (SMOTENC), not from the data. Removing race from the model cut that gap by 55% with no loss in AUROC.

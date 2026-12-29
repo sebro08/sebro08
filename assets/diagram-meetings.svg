@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 600" width="880" height="600" role="img" aria-label="Board meeting seen from above: three visitors ask questions, a factory deals three kinds of agenda items onto the session table, and an adapter seats a board member as a system user" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Board meeting seen from above: three visitors ask questions, a factory deals three kinds of agenda items onto the session table, and an adapter seats a board member as a system user</title>
+<clipPath id="f"><rect width="880" height="600" rx="14"/></clipPath><g clip-path="url(#f)">
+<rect width="880" height="600" fill="#e4ded2"/>
+<text x="28" y="42" font-size="20" fill="#2b211b" text-anchor="start" font-family="'Avenir Next','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-weight="800">A meeting, seen from above</text>
+<text x="28" y="61" font-size="11" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">four design patterns, each doing one job at the table</text>
+<rect x="306" y="146" width="48" height="26" rx="8" fill="#8f8374" stroke="none" stroke-width="0" />
+<rect x="306" y="446" width="48" height="26" rx="8" fill="#8f8374" stroke="none" stroke-width="0" />
+<rect x="426" y="146" width="48" height="26" rx="8" fill="#8f8374" stroke="none" stroke-width="0" />
+<rect x="426" y="446" width="48" height="26" rx="8" fill="#8f8374" stroke="none" stroke-width="0" />
+<rect x="546" y="146" width="48" height="26" rx="8" fill="#8f8374" stroke="none" stroke-width="0" />
+<rect x="546" y="446" width="48" height="26" rx="8" fill="#8f8374" stroke="none" stroke-width="0" />
+<rect x="262" y="166" width="406" height="288" rx="30" fill="#4a2c1c" stroke="none" stroke-width="0" opacity=".25" transform="translate(4 7)"/>
+<rect x="262" y="166" width="406" height="288" rx="30" fill="#7a4a2d" stroke="none" stroke-width="0" />
+<rect x="272" y="176" width="386" height="268" rx="24" fill="#8a5635" stroke="none" stroke-width="0" />
+<text x="290" y="427" font-size="15" fill="#fff4e6" text-anchor="start" font-family="'Avenir Next','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-weight="800">Session</text>
+<text x="640" y="425" font-size="11" fill="#f0d9c0" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">accept(visitor)</text>
+<g transform="rotate(-3 343 287)">
+<rect x="290" y="225" width="110" height="134" rx="2" fill="#3a2114" stroke="none" stroke-width="0" opacity=".35"/>
+<rect x="288" y="222" width="110" height="134" rx="2" fill="#fffdf7" stroke="none" stroke-width="0" />
+<rect x="288" y="222" width="110" height="5" rx="0" fill="#b3392b" stroke="none" stroke-width="0" />
+<text x="298" y="248" font-size="12" fill="#2b211b" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">Informative</text>
+<rect x="298" y="263" width="10" height="10" rx="1" fill="none" stroke="#b3392b" stroke-width="1.5" />
+<path d="M300,268 l3,3 l5,-7" fill="none" stroke="#b3392b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<text x="315" y="272" font-size="11" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">notes</text>
+</g>
+<g transform="rotate(1.5 464 287)">
+<rect x="411" y="225" width="110" height="134" rx="2" fill="#3a2114" stroke="none" stroke-width="0" opacity=".35"/>
+<rect x="409" y="222" width="110" height="134" rx="2" fill="#fffdf7" stroke="none" stroke-width="0" />
+<rect x="409" y="222" width="110" height="5" rx="0" fill="#b3392b" stroke="none" stroke-width="0" />
+<text x="419" y="248" font-size="12" fill="#2b211b" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">Strategic</text>
+<rect x="419" y="263" width="10" height="10" rx="1" fill="none" stroke="#b3392b" stroke-width="1.5" />
+<path d="M421,268 l3,3 l5,-7" fill="none" stroke="#b3392b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<text x="436" y="272" font-size="11" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">notes</text>
+<rect x="419" y="287" width="10" height="10" rx="1" fill="none" stroke="#b3392b" stroke-width="1.5" />
+<path d="M421,292 l3,3 l5,-7" fill="none" stroke="#b3392b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<text x="436" y="296" font-size="11" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">decisions</text>
+<rect x="419" y="311" width="10" height="10" rx="1" fill="none" stroke="#b3392b" stroke-width="1.5" />
+<path d="M421,316 l3,3 l5,-7" fill="none" stroke="#b3392b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<text x="436" y="320" font-size="11" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">tasks</text>
+</g>
+<g transform="rotate(-1.5 585 287)">
+<rect x="532" y="225" width="110" height="134" rx="2" fill="#3a2114" stroke="none" stroke-width="0" opacity=".35"/>
+<rect x="530" y="222" width="110" height="134" rx="2" fill="#fffdf7" stroke="none" stroke-width="0" />
+<rect x="530" y="222" width="110" height="5" rx="0" fill="#b3392b" stroke="none" stroke-width="0" />
+<text x="540" y="248" font-size="12" fill="#2b211b" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">Approval</text>
+<rect x="540" y="263" width="10" height="10" rx="1" fill="none" stroke="#b3392b" stroke-width="1.5" />
+<path d="M542,268 l3,3 l5,-7" fill="none" stroke="#b3392b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<text x="557" y="272" font-size="11" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">vote</text>
+</g>
+<text x="464" y="386" font-size="11" fill="#fff4e6" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">agenda_items: one table, one &quot;type&quot; column</text>
+<rect x="396" y="402" width="136" height="30" rx="2" fill="#fffdf7" stroke="none" stroke-width="0" />
+<text x="464" y="421" font-size="11.5" fill="#2b211b" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">Minutes (PDF)</text>
+<rect x="322" y="84" width="284" height="42" rx="5" fill="#2b211b" stroke="none" stroke-width="0" />
+<text x="464" y="102" font-size="12" fill="#fff" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">AgendaItemFactory</text>
+<text x="464" y="117" font-size="10.5" fill="#d9cbb9" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">create(options)</text>
+<path d="M343,128 V210" fill="none" stroke="#2b211b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 5"/>
+<polygon points="343.0,217.0 338.5,208.0 347.5,208.0" fill="#2b211b"/>
+<path d="M464,128 V210" fill="none" stroke="#2b211b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 5"/>
+<polygon points="464.0,217.0 459.5,208.0 468.5,208.0" fill="#2b211b"/>
+<path d="M585,128 V210" fill="none" stroke="#2b211b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 5"/>
+<polygon points="585.0,217.0 580.5,208.0 589.5,208.0" fill="#2b211b"/>
+<text x="622" y="100" font-size="11" fill="#b3392b" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">FACTORY</text>
+<text x="622" y="115" font-size="10.5" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">what it holds decides its type</text>
+<text x="28" y="104" font-size="11" fill="#b3392b" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">VISITOR</text>
+<text x="28" y="119" font-size="10.5" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">ask anything, change no entity</text>
+<path d="M36,172 h134 a8,8 0 0 1 8,8 v12 l10,8 l-10,6 v8 a8,8 0 0 1 -8,8 h-134 a8,8 0 0 1 -8,-8 v-34 a8,8 0 0 1 8,-8 Z" fill="#fffdf7"/>
+<text x="40" y="192" font-size="11.5" fill="#2b211b" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Which sessions</text>
+<text x="40" y="208" font-size="11.5" fill="#2b211b" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">did I miss?</text>
+<text x="28" y="240" font-size="10.5" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">AbsenceVisitor</text>
+<ellipse cx="210" cy="200" rx="15" ry="22" fill="#c46a4a"/>
+<circle cx="210" cy="200" r="11" fill="#3a2a20" stroke="none" stroke-width="0" />
+<path d="M230,200 H250" fill="none" stroke="#b3392b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<polygon points="257.0,200.0 248.0,204.5 248.0,195.5" fill="#b3392b"/>
+<path d="M36,270 h134 a8,8 0 0 1 8,8 v12 l10,8 l-10,6 v8 a8,8 0 0 1 -8,8 h-134 a8,8 0 0 1 -8,-8 v-34 a8,8 0 0 1 8,-8 Z" fill="#fffdf7"/>
+<text x="40" y="290" font-size="11.5" fill="#2b211b" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Which minutes</text>
+<text x="40" y="306" font-size="11.5" fill="#2b211b" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">did I present in?</text>
+<text x="28" y="338" font-size="10.5" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">PresenterFilterVisitor</text>
+<ellipse cx="210" cy="298" rx="15" ry="22" fill="#c46a4a"/>
+<circle cx="210" cy="298" r="11" fill="#3a2a20" stroke="none" stroke-width="0" />
+<path d="M230,298 H250" fill="none" stroke="#b3392b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<polygon points="257.0,298.0 248.0,302.5 248.0,293.5" fill="#b3392b"/>
+<path d="M36,368 h134 a8,8 0 0 1 8,8 v12 l10,8 l-10,6 v8 a8,8 0 0 1 -8,8 h-134 a8,8 0 0 1 -8,-8 v-34 a8,8 0 0 1 8,-8 Z" fill="#fffdf7"/>
+<text x="40" y="388" font-size="11.5" fill="#2b211b" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Which minutes</text>
+<text x="40" y="404" font-size="11.5" fill="#2b211b" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">gave me a task?</text>
+<text x="28" y="436" font-size="10.5" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">ResponsibleFilterVisitor</text>
+<ellipse cx="210" cy="396" rx="15" ry="22" fill="#c46a4a"/>
+<circle cx="210" cy="396" r="11" fill="#3a2a20" stroke="none" stroke-width="0" />
+<path d="M230,396 H250" fill="none" stroke="#b3392b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<polygon points="257.0,396.0 248.0,400.5 248.0,391.5" fill="#b3392b"/>
+<text x="700" y="196" font-size="11" fill="#b3392b" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">ADAPTER</text>
+<text x="700" y="211" font-size="10.5" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">same chair for everyone</text>
+<rect x="676" y="258" width="26" height="52" rx="8" fill="#8f8374" stroke="none" stroke-width="0" />
+<ellipse cx="722" cy="284" rx="15" ry="22" fill="#4d6b8a"/>
+<circle cx="722" cy="284" r="11" fill="#3a2a20" stroke="none" stroke-width="0" />
+<rect x="746" y="262" width="112" height="44" rx="3" fill="#fffdf7" stroke="#2b211b" stroke-width="1.5" />
+<text x="802" y="280" font-size="12" fill="#2b211b" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">IUserSys</text>
+<text x="802" y="296" font-size="10.5" fill="#6d6055" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">getRol()</text>
+<text x="706" y="332" font-size="10.5" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">BoardMember, wrapped by</text>
+<text x="706" y="347" font-size="10.5" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">UserJDAdapter, reads as</text>
+<text x="706" y="362" font-size="10.5" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">any other system user</text>
+<path d="M28,502 H852" fill="none" stroke="#c9bfae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="28" y="530" font-size="13" fill="#2b211b" text-anchor="start" font-family="'Avenir Next','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-weight="800">Before</text>
+<text x="28" y="549" font-size="10.5" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">email invitations, agenda, files</text>
+<text x="312" y="530" font-size="13" fill="#2b211b" text-anchor="start" font-family="'Avenir Next','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-weight="800">During</text>
+<text x="312" y="549" font-size="10.5" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">attendance, votes, decisions, tasks</text>
+<text x="596" y="530" font-size="13" fill="#2b211b" text-anchor="start" font-family="'Avenir Next','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-weight="800">After</text>
+<text x="596" y="549" font-size="10.5" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">minutes as PDF, searchable by person</text>
+<text x="28" y="580" font-size="10.5" fill="#6d6055" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Angular 19 · Express · TypeORM · MySQL</text>
+</g><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowNWYzNGIwZS0wZmZkLTQ3Y2ItOGRkMC0wOTU3OTAzNzc2MTIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHGaNClt/nCg+z59uxuUBwQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowMDc5YTk2MS05OThhLTRhMGItOGZmYi1hNGQ2NTA3MWUzMDRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNouGVxianzA0+F/MR706+ArwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggT6bbjp3/XQdhdvJJP6DxTykd3mMfOvE51dRTK0Jb0rWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaA/lFf2HneEMwy+v3PCTFtAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFtq9z0uWoG2Av5QrvTIH86bjjH6aIRlyjshsV2m+K3DZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTcDZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjA1ZjM0YjBlLTBmZmQtNDdjYi04ZGQwLTA5NTc5MDM3NzYxMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjhkOTBhYzYxLWRjMTAtNGM0Yy1iYzc5LWY0NGEwZTZlMGVmZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBPptuOnf9dB2F28kk/oPFPKR3eYx868TnV1FMrQlvStaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg5yG91O2W50zwE0ASp3K+l8f0+tmAkY0sMssl/wvku3miY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggVIUhZQUjVmvK/H5b/jggpD80uljTmIN34hDOPWi3ecB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMEmjhH0aiqzBqSmHs2Uuub/beXwUU2CBF0oEemxMZDNti1hLLxb58xSCo8C5ikdpil7ukx5GLJi96Hvae7zWEE=</c2pa:manifest></metadata></svg>
